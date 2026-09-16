@@ -66,4 +66,4 @@ gpresult /r
 whoami /groups
 ```
 
-Some credentials, tokens, certificates, VPN sessions, or application secrets may remain tied to the previous security context and can require reauthentication. If Windows creates an unexpected profile, stop user activity and correct the mapping before copying data between directories.
+Some credentials, tokens, certificates, VPN sessions, and application secrets may remain associated with the previous security context and may require reauthentication. If Windows generates an unexpected user profile, pause all user activity and resolve the profile mapping issue before transferring data between directories.
