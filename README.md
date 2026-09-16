@@ -1,5 +1,8 @@
 # Profwiz
 
+Download latest version from Releases:       
+https://github.com/wizmigr/Profwiz/releases/tag/v3.5
+
 ## Introduction
 
 Profwiz is the executable used by User Profile Wizard to migrate an existing Windows user profile so that it can be used by a different account. The objective is to preserve the user environment while changing the Windows identity associated with it. This is useful during Active Directory domain migrations, workstation reassignment, transitions from local accounts to domain accounts, domain-to-workgroup changes, and migrations to Azure AD accounts.
@@ -66,4 +69,4 @@ gpresult /r
 whoami /groups
 ```
 
-Some credentials, tokens, certificates, VPN sessions, and application secrets may remain associated with the previous security context and may require reauthentication. If Windows generates an unexpected user profile, pause all user activity and resolve the profile mapping issue before transferring data between directories.
+Certain credentials, tokens, certificates, VPN connections, or application secrets may still be linked to the previous security context and require users to authenticate again. If Windows creates an unintended profile, stop further activity and correct the profile assignment before copying or migrating data between folders.
